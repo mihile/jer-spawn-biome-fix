@@ -28,6 +28,12 @@ Use the original JER jar. This addon does not include or replace Just Enough Res
 - Biome data is read from the active registry after world join.
 - If no biome is found for a mob, JER will still show `Unknown`.
 
+## Credits and Use
+
+This small compatibility addon was created with help from OpenAI Codex.
+
+Use it however you like. You may copy, modify, redistribute, repackage, or use parts of this project in your own work, subject to the MIT License below. Attribution is appreciated but not required.
+
 ## Build
 
 ```powershell
